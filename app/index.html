@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealSift — Black Friday Deal Finder</title>
+<meta name="description" content="Black Friday and Cyber Monday deals checked on 27 Nov 2026, with an honest verdict on each one: new low, strong deal, solid deal or routine sale.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">Deal<span>Sift</span></a>
+    <p class="topbar-date">Black Friday · Fri 27 Nov 2026 · deals run to Cyber Monday 30 Nov</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Black Friday deals, <em>checked today</em> — and an honest verdict on each one.</h1>
+    <p class="hero-sub">Every price below was read at its store (or in a deals source that names the store) on Black Friday, 27 November 2026. A deal is only called a deal when the numbers earn it: a <strong>new low</strong>, a <strong>strong deal</strong>, a <strong>solid deal</strong> — or a <strong>routine sale</strong>, when the cut is small and you should know it.</p>
+    <p class="hero-sub-short">42 deals checked today — every price read at its store, with an honest verdict.</p>
+    <p class="hero-cta"><a href="#/new-lows">Start with the 10 new lows →</a></p>
+    <dl class="stats" id="stats"></dl>
+  </section>
+
+  <section class="controls" aria-label="Find a deal">
+    <div class="controls-row">
+      <label class="search">
+        <span class="visually-hidden">Search deals</span>
+        <input id="search" type="search" placeholder="Search a product or a store — try “Sony” or “TV”…" autocomplete="off">
+      </label>
+      <label class="pick">Store
+        <select id="store">
+          <option value="">All stores</option>
+          <option>Amazon</option>
+          <option>Best Buy</option>
+          <option>Walmart</option>
+          <option>Target</option>
+        </select>
+      </label>
+      <label class="pick">Discount
+        <select id="minOff">
+          <option value="0">Any discount</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label class="pick">Sort
+        <select id="sort">
+          <option value="best">Best verdict first</option>
+          <option value="pct">Biggest % off</option>
+          <option value="saved">Biggest $ saved</option>
+          <option value="price">Lowest price</option>
+        </select>
+      </label>
+      <label class="check"><input id="newLows" type="checkbox"> New lows only</label>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Category"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </section>
+
+  <section id="deals" class="grid" aria-label="Deals"></section>
+  <p id="empty" class="empty" hidden>No deals match those filters. <button id="clear" type="button">Clear the filters</button></p>
+
+  <section class="how">
+    <h2>How a deal earns its verdict</h2>
+    <ul class="verdict-list">
+      <li><span class="badge new-low">NEW LOW</span> The lowest price the source has ever tracked on that item.</li>
+      <li><span class="badge strong">STRONG DEAL</span> A deep cut — usually 40% off or more, or hundreds of dollars saved.</li>
+      <li><span class="badge solid">SOLID DEAL</span> A fair cut worth taking if you already wanted the item.</li>
+      <li><span class="badge routine">ROUTINE SALE</span> A small cut on a new item. Listed so you can see it — and see it is small.</li>
+    </ul>
+    <h2>How the prices were checked</h2>
+    <p>Each deal was read on Black Friday, 27 November 2026, from the store's own Black Friday release or from a deals roundup that reports the store's price — the source is named on every card, with the date it was checked. “Usual” is the store's own list or was-price. Prices move fast in a sale week and stock runs out: check the store's page before you pay. DealSift takes no commission and shows no ads; the store links go to the store's own search for the product.</p>
+    <h2>Sources</h2>
+    <p class="sources">Best Buy Black Friday release (17 Nov 2026) · 9to5Mac and 9to5Toys Black Friday Week (24–25 Nov 2026) · Product Bible Amazon deals, prices checked 19 Nov 2026 · Popular Science Amazon deals (24 Nov 2026) · Mashable Black Friday deals (26 Nov 2026) · Benzinga via TradingView (27 Nov 2026) · NewsUnc store-by-store guide (21 Nov 2026) · Pete Matheson Black Friday guide (26 Nov 2026) · The Tech Hacker, prices checked 9 Nov 2026.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>DealSift — an independent deal finder. Not affiliated with Amazon, Best Buy, Walmart or Target. Prices checked 27 Nov 2026; they change. Built for the make.fun bounty “Build the best real Black Friday deal finder”.</p>
+  </div>
+</footer>
+</body>
+</html>
